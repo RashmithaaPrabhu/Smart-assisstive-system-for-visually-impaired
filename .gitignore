@@ -1,0 +1,15 @@
+# Ignore audio files
+*.mp3
+
+# Ignore model files
+*.pt
+*.onnx
+
+# Ignore generated images
+*.jpg
+*.png
+
+# Ignore IDE & env
+.idea/
+.venv/
+__pycache__/
